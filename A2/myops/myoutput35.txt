@@ -1,0 +1,47 @@
+main:
+t1 = 0
+j = t1
+t2 = 0
+i = t2
+L2:
+L1:
+t3 = i
+t4 = 10
+t5 = t3 < t4
+if (t5) goto L3
+goto L4
+L3:
+t6 = j
+t7 = 1
+t8 = t6 + t7
+j = t8
+L6:
+L5:
+t9 = j
+t10 = i
+t11 = t9 < t10
+if (t11) goto L7
+goto L8
+L7:
+t12 = j
+t13 = 1
+t14 = t12 + t13
+j = t14
+L9:
+t15 = j
+t16 = 0
+t17 = t15 > t16
+if (t17) goto L10
+goto L11
+L10:
+t18 = j
+t19 = 2
+t20 = t18 + t19
+j = t20
+goto L12
+L11:
+L12:
+goto L6
+L8:
+goto L2
+L4:

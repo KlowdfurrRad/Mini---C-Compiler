@@ -1,0 +1,29 @@
+main:
+t1 = 0
+j = t1
+t2 = 0
+i = t2
+L1:
+t3 = i
+t4 = j
+t5 = t3 < t4
+if (t5) goto L2
+goto L3
+L2:
+L5:
+L4:
+t6 = i
+t7 = 10
+t8 = t6 < t7
+if (t8) goto L6
+goto L7
+L6:
+t9 = j
+t10 = 1
+t11 = t9 + t10
+j = t11
+goto L5
+L7:
+goto L8
+L3:
+L8:

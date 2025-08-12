@@ -1,0 +1,11 @@
+1: p = q + r
+2: s = p + 1
+3: if s < t goto L1
+4: u = s + t
+5: v = q + r
+6: L1:
+7: w = u + t
+8: print w
+1
+2
+5

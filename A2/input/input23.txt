@@ -1,0 +1,25 @@
+int main(int m,int n,int a) {
+ int i;
+ int j;
+ int b;
+ int c;
+ int d;
+ int x;
+ int y;
+ int z;
+ for(i=0;i<n;i=i+1)
+ {
+    x=x+1;
+    for(j=0;j<m;j=j+1)
+    {
+        if(a<b||b<c&&c<d)
+        {
+            y=y+1;
+        }
+        else
+        {
+            z=z+1;
+        }
+    }
+ }
+}

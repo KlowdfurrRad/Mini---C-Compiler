@@ -1,0 +1,9 @@
+int f(int a, char a[10]){
+	return 0;
+}
+
+int main(){
+	int i;
+	for(;i < 10;){
+	}
+}

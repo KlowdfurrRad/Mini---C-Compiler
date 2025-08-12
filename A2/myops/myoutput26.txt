@@ -1,0 +1,62 @@
+main:
+L7:
+L3:
+L1:
+t1 = a
+t2 = 3
+t3 = t1 >= t2
+if (t3) goto L2
+goto L6
+L2:
+t4 = b
+t5 = 5
+t6 = t4 >= t5
+if (t6) goto L8
+goto L6
+L6:
+L4:
+t7 = c
+t8 = a
+t9 = t7 <= t8
+if (t9) goto L5
+goto L9
+L5:
+t10 = y
+t11 = a
+t12 = t10 > t11
+if (t12) goto L8
+goto L9
+L8:
+t13 = y
+t14 = 1
+t15 = t13 + t14
+y = t15
+goto L10
+L9:
+L14:
+L13:
+L11:
+t16 = a
+t17 = b
+t18 = t16 >= t17
+if (t18) goto L12
+goto L15
+L12:
+t19 = b
+t20 = c
+t21 = t19 <= t20
+if (t21) goto L16
+goto L15
+L15:
+t22 = z
+t23 = 1
+t24 = t22 + t23
+z = t24
+goto L17
+L16:
+t25 = a
+t26 = 1
+t27 = t25 + t26
+a = t27
+L17:
+L10:

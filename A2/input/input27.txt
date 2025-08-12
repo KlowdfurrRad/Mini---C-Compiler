@@ -1,0 +1,10 @@
+int main() {
+int a;
+int b;
+int y;
+int z;
+ if((a>=3 && b>=5)||(a>3&&a>4))
+ {y=y+1;}
+ else
+ {z=z+1;}
+}

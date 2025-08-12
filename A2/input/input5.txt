@@ -1,0 +1,11 @@
+int x1;
+char a_11[20];
+int aA1;
+int b__1;
+int result;
+int  main()
+{
+    if (!(aA1 > b__1)) {
+    result = 1;
+    }
+}

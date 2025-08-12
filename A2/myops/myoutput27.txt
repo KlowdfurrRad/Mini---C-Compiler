@@ -1,0 +1,40 @@
+main:
+L7:
+L3:
+L1:
+t1 = a
+t2 = 3
+t3 = t1 >= t2
+if (t3) goto L2
+goto L6
+L2:
+t4 = b
+t5 = 5
+t6 = t4 >= t5
+if (t6) goto L8
+goto L6
+L6:
+L4:
+t7 = a
+t8 = 3
+t9 = t7 > t8
+if (t9) goto L5
+goto L9
+L5:
+t10 = a
+t11 = 4
+t12 = t10 > t11
+if (t12) goto L8
+goto L9
+L8:
+t13 = y
+t14 = 1
+t15 = t13 + t14
+y = t15
+goto L10
+L9:
+t16 = z
+t17 = 1
+t18 = t16 + t17
+z = t18
+L10:

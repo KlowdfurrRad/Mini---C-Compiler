@@ -1,0 +1,36 @@
+global x1
+global b
+global c
+global result
+main:
+L5:
+L3:
+L1:
+t2 = a
+t3 = b
+t4 = t2 < t3
+if (t4) goto L6
+goto L2
+L2:
+t5 = b
+t6 = c
+t7 = t5 < t6
+if (t7) goto L6
+goto L4
+L4:
+t8 = c
+t9 = d
+t10 = t8 < t9
+if (t10) goto L6
+goto L7
+L6:
+t11 = 1
+result = t11
+goto L8
+L7:
+t12 = 0
+result = t12
+t13 = result
+retval = t13
+return
+L8:

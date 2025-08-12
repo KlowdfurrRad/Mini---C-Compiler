@@ -1,0 +1,6 @@
+int main(int a,int b,int c,char y[10]) {
+ if((a<b||b>c)&&y>a)
+ {
+    y=y+1;
+ }
+}

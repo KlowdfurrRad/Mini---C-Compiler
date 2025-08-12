@@ -1,0 +1,20 @@
+global a
+global ar1[5]
+
+main:
+t1 = 'h'
+t3 = '\n'
+t4 = '\0'
+t5 = 0
+t6 = 1
+t7 = 2
+t8 = 3
+arr = ar1
+arr[t5] = t1
+t10 = arr[t5]
+arr[t6] = t10
+arr[t7] = t3
+arr[t8] = t4
+param1 = arr
+call printf 1
+return

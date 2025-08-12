@@ -1,0 +1,12 @@
+int main(){
+    int x;
+    int y;
+    x = 4;
+    y = 7;
+    if (x == 4){
+        printf("x is 4\n");
+    } else {
+        printf("x is not 4 ?\n");
+    }
+    return 0;
+}

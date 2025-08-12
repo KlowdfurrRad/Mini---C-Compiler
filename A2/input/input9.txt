@@ -1,0 +1,13 @@
+int x1;
+char a_11[20];
+int b;
+int  main()
+{
+    int x;
+    int i;
+    for(i=0;i<5&&i>0;i=i+1**9-5*b)
+    {
+        x=x+1;
+        x=x**2-4;
+    }
+}

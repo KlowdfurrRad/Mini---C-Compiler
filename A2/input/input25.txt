@@ -1,0 +1,12 @@
+int main(int a,int b,int c,int x) {
+ int y;
+ int z;
+ if((a<=b||b>c)&&y>=a||(3==4))
+ {
+    y=y+1;
+ }
+ else
+ {
+    z=z+1;
+ }
+}

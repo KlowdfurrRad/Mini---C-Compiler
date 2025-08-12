@@ -1,0 +1,17 @@
+int main()
+{
+    int x;
+    int a;
+    int b;
+    int c;
+    int d;
+    int y;
+    int z;
+    char s[10];
+    if(a>b || (a<c || !(a>d)))
+    {
+        z=z+1;
+        y=y+1;
+        s[1]='b';
+    }
+}

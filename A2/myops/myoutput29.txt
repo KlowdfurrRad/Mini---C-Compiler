@@ -1,0 +1,31 @@
+main:
+t1 = 0
+true = t1
+L3:
+L1:
+t2 = x
+t3 = y
+t4 = t2 > t3
+if (t4) goto L2
+goto L5
+L2:
+t5 = x
+t6 = "!#true"
+param1 = t6
+call f
+t7 = retval
+t8 = t5 >= t7
+if (t8) goto L4
+goto L5
+L4:
+t9 = y
+t10 = 1
+t11 = t9 + t10
+y = t11
+goto L6
+L5:
+t12 = z
+t13 = 1
+t14 = t12 + t13
+z = t14
+L6:

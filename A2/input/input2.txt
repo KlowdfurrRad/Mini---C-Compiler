@@ -1,0 +1,14 @@
+int x1;
+char a_11[20];
+int  main()
+{
+    int a;
+    int b;
+    int c;
+    int result;
+    if (a < b && b < c) {
+    result = 1;
+    } else {
+    result = 0;
+    }
+}

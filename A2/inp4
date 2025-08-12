@@ -1,0 +1,7 @@
+int main(){
+int a;
+int b;
+int c;
+if(a < b) while(b < c) b = b + 1;
+else a = a + 1;
+}

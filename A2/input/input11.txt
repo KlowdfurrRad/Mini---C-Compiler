@@ -1,0 +1,8 @@
+int func(int a,int b) {
+a = a+b;
+return a;
+}
+int main(int c)
+{
+    return func(c,1);
+}

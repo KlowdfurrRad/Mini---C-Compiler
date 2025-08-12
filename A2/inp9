@@ -1,0 +1,9 @@
+int main(){
+	char arr[10];
+	int x;
+	int y;
+	x = 10;
+	y = 20;
+	arr[8] = 'a';
+	arr[x * y] = 'b';
+}

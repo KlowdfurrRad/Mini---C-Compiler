@@ -1,0 +1,20 @@
+func:
+a = param1
+b = param2
+t1 = a
+t2 = b
+t3 = t1 + t2
+a = t3
+t4 = a
+retval = t4
+return
+main:
+c = param1
+t5 = c
+t6 = 1
+param1 = t5
+param2 = t6
+call func
+t7 = retval
+retval = t7
+return

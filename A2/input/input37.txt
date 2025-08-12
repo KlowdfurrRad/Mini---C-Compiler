@@ -1,0 +1,24 @@
+int main(char str__[10])
+{
+    int i;
+    int j;
+    char str[10];
+    j=0;
+    i=0;
+    for(;i<10||j<20;)
+    {
+        j=j+1;
+        while(j<i)
+        {
+            j=j+1;
+            if(j>0)
+            {
+                j=j+2;
+            }
+        }
+    }
+    str[0]=str__[0];
+    str[1]='a';
+    fun(str,"string");
+    return i*j**3+5-8*9/2;
+}

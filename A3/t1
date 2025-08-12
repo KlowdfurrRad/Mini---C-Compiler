@@ -1,0 +1,27 @@
+printer:
+t1 = param1
+t2 = param2
+param1 = t1
+param2 = t2
+return
+
+main:
+t1 = 1
+L1:
+t5 = 8
+t2 = t1 != t5
+if(t2) goto L2
+goto L3
+L2:
+t3 = "its a print\n"
+param1 = t3
+call printf 1
+t4 = 2
+t1 = t1 * t4
+goto L1
+L3:
+t10 = "its a done, final i = %d\n"
+param1 = t10
+param2 = t1
+call printer 2
+return

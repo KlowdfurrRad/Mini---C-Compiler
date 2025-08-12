@@ -1,0 +1,30 @@
+main:
+t1 = 0
+i = t1
+L2:
+L1:
+t2 = i
+t3 = 5
+t4 = t2 < t3
+if (t4) goto L3
+goto L4
+L3:
+t8 = "Iteration %d %d"
+t9 = i
+t10 = i
+t11 = 1
+t12 = t10 + t11
+param1 = t8
+param2 = t9
+param3 = t12
+call printf
+t13 = retval
+t5 = i
+t6 = 1
+t7 = t5 + t6
+i = t7
+goto L2
+L4:
+t14 = 0
+retval = t14
+return

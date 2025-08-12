@@ -1,0 +1,15 @@
+int fun(){
+    int a;
+    int b;
+    a=5;
+    b=1;
+    if(a<b) {
+        return 1;
+    }
+}
+
+
+int main(){
+    printf("%d",fun());
+    return 0;
+}

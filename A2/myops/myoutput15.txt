@@ -1,0 +1,14 @@
+main:
+x = param1
+t2 = 0
+t3 = 'a'
+x[t2] = t3
+t4 = "Result: %d"
+t5 = x
+param1 = t4
+param2 = t5
+call printf
+t6 = retval
+t7 = x
+retval = t7
+return

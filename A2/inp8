@@ -1,0 +1,3 @@
+int main(){
+char arr[10]; //this is a commment
+} //this is a comment

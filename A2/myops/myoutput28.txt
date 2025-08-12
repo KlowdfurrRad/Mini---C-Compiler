@@ -1,0 +1,43 @@
+main:
+L3:
+L1:
+t1 = a
+t2 = b
+t3 = t1 == t2
+if (t3) goto L4
+goto L2
+L2:
+t4 = x
+t5 = a
+t6 = b
+t7 = t5 + t6
+param1 = t7
+call f
+t8 = retval
+t9 = a
+t10 = d
+t11 = t9 ** t10
+param1 = t11
+call f
+t12 = retval
+t13 = t8 + t12
+param1 = t13
+call f
+t14 = retval
+t15 = t4 == t14
+if (t15) goto L4
+goto L5
+L4:
+t16 = y
+t17 = 1
+t18 = t16 + t17
+y = t18
+goto L6
+L5:
+L6:
+t19 = a
+t20 = b
+t21 = t19 + t20
+param1 = t21
+call g
+t22 = retval

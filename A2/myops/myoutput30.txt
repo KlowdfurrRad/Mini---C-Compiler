@@ -1,0 +1,39 @@
+global x
+global y
+global z
+main:
+a = param1
+b = param2
+c = param3
+L1:
+t1 = a
+t2 = b
+t3 = t1 < t2
+if (t3) goto L2
+goto L3
+L2:
+t4 = y
+t5 = 1
+t6 = t4 + t5
+y = t6
+goto L4
+L3:
+L5:
+t7 = b
+t8 = c
+t9 = t7 > t8
+if (t9) goto L6
+goto L7
+L6:
+t10 = z
+t11 = 1
+t12 = t10 + t11
+z = t12
+goto L8
+L7:
+t13 = x
+t14 = 1
+t15 = t13 + t14
+x = t15
+L8:
+L4:

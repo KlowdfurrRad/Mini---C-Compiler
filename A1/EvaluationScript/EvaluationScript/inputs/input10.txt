@@ -1,0 +1,6 @@
+int arr[3], brr[12][24], c;
+
+void fxn(int ar[], int br[][3],int cc){
+	for(;a <= ar[3];);
+	return arr;
+}

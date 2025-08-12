@@ -1,0 +1,17 @@
+int main()
+{
+    int i;
+    int j;
+    int k;
+    if(i==0&&j<=0||k>0)
+    {
+        if(k>=j)
+        {
+            printf("Hello World\n");
+        }
+    }
+    else
+    {
+        printf("Finished\n");
+    }
+}

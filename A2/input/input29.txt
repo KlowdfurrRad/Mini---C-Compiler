@@ -1,0 +1,16 @@
+int main()
+{
+    int true;
+    int x;
+    int y;
+    int z;
+    true=0;
+    if(x>y&&x>=f("!#true"))
+    {
+        y=y+1;
+    }
+    else
+    {
+        z=z+1;
+    }
+}

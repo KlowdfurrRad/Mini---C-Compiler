@@ -1,0 +1,42 @@
+global x1
+global b
+main:
+t2 = 0
+i = t2
+L4:
+L3:
+L1:
+t3 = i
+t4 = 5
+t5 = t3 < t4
+if (t5) goto L2
+goto L6
+L2:
+t6 = i
+t7 = 0
+t8 = t6 > t7
+if (t8) goto L5
+goto L6
+L5:
+t18 = x
+t19 = 1
+t20 = t18 + t19
+x = t20
+t21 = x
+t22 = 2
+t23 = t21 ** t22
+t24 = 4
+t25 = t23 - t24
+x = t25
+t9 = i
+t10 = 1
+t11 = 9
+t12 = t10 ** t11
+t13 = t9 + t12
+t14 = 5
+t15 = b
+t16 = t14 * t15
+t17 = t13 - t16
+i = t17
+goto L4
+L6:

@@ -1,0 +1,11 @@
+global b
+f:
+t1 = a
+retval = t1
+return
+main:
+t2 = 5
+b = t2
+t3 = 0
+retval = t3
+return

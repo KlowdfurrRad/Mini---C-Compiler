@@ -1,0 +1,5 @@
+int main(int c,int b)
+{
+    int a;
+    return fun(a+2,b+c);
+}

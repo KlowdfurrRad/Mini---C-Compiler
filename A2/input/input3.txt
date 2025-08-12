@@ -1,0 +1,16 @@
+int x1;
+char a_11[20];
+int b;
+int c;
+int result;
+int  main()
+{
+    int a;
+    int d;
+    if (a < b || b < c||c<d) {
+    result = 1;
+    } else {
+    result = 0;
+    return result;
+    }
+}

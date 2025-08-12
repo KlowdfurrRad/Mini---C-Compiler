@@ -1,0 +1,6 @@
+int main(char x[20])
+{
+   x[0]='a';
+   printf("Result: %d", x);
+   return x;
+}

@@ -1,0 +1,31 @@
+add:
+a = param1
+b = param2
+t1 = a
+t2 = b
+t3 = t1 + t2
+result = t3
+t4 = result
+retval = t4
+return
+main:
+t5 = 5
+x = t5
+t6 = 10
+y = t6
+t7 = x
+t8 = y
+param1 = t7
+param2 = t8
+call add 2
+t9 = retval
+sum = t9
+t10 = "Sum is %d\n"
+t11 = sum
+param1 = t10
+param2 = t11
+call printf 2
+t12 = retval
+t13 = 0
+retval = t13
+return

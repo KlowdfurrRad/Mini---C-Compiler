@@ -1,0 +1,18 @@
+global x1
+global aA1
+global b__1
+global result
+main:
+L2:
+L1:
+t2 = aA1
+t3 = b__1
+t4 = t2 > t3
+if (t4) goto L4
+goto L3
+L3:
+t5 = 1
+result = t5
+goto L5
+L4:
+L5:

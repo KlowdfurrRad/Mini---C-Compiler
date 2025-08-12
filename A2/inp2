@@ -1,0 +1,20 @@
+int func(int a, int b, int c, int d){
+	return a == b || c == d;
+}
+
+int main(){
+	int a;
+	int b;
+	int c;
+	int d;
+	if( a > 0 ){
+		func(a,b,c,d);
+	} else {
+		func(a , a, a, a);
+	}
+	while( c < 0 ){
+		c = c + 1;
+	}
+	return a;
+}
+

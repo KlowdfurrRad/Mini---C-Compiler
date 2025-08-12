@@ -1,0 +1,33 @@
+int n;
+int m;
+
+int func() {
+return 0;
+}
+
+int main()
+{
+     int i;
+     int j;
+     int result;
+     char str_1_2__11_STR[10];
+     result=0;
+     for(i=0;i<n;i=i+1)
+     {
+        for(j=0;j<m;j=j+1)
+        {
+            if(i<j)
+            {
+                result=i*j;
+            }
+            else
+            {
+                result=i/j;
+                return result;
+            }
+        }
+        j=i+j;
+        str_1_2__11_STR[j]='a';
+     }
+     return result;
+}

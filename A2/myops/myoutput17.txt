@@ -1,0 +1,12 @@
+main:
+t1 = 5
+a = t1
+t2 = 10
+b = t2
+t3 = a
+t4 = b
+t5 = t3 + t4
+c = t5
+t6 = 0
+retval = t6
+return

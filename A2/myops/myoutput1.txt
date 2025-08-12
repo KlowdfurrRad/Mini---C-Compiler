@@ -1,0 +1,24 @@
+global x1
+main:
+t2 = 5
+t3 = c
+t4 = t2 * t3
+t5 = f
+t6 = e
+t7 = t5 ** t6
+t8 = t4 - t7
+a = t8
+L1:
+t9 = a
+t10 = b
+t11 = t9 < t10
+if (t11) goto L2
+goto L3
+L2:
+t12 = b
+a = t12
+goto L4
+L3:
+t13 = a
+b = t13
+L4:

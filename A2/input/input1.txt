@@ -1,0 +1,16 @@
+int x1;
+char a_11[20];
+int  main()
+{
+    int a;
+    int c;
+    int f;
+    int e;
+    int b;
+    a=5*c-f**e;
+    if (a < b) {
+    a = b;
+    } else {
+    b = a;
+    }
+}

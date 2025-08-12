@@ -1,0 +1,11 @@
+int func(int a, int b, int c){
+    return a + b + c;
+}
+
+int addone ( char str [] , int size ) {
+    int i;
+    for (i = 0; i < size; i = i + 1) {
+        str[i] = 60 + i; 
+    }
+    return 1;
+}

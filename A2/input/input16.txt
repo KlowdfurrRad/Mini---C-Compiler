@@ -1,0 +1,14 @@
+int b;
+
+int f()
+{
+    int a;
+    int b;
+    return a;
+}
+
+int main() 
+{
+b = 5;
+return 0;
+}

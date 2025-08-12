@@ -1,0 +1,23 @@
+int x1;
+char a_11[20];
+int fun()
+{
+    char str[10];
+    str[2]='a';
+    str[2]=str[3*2-5];
+    return 0;
+}
+int  f(char str[10])
+{
+    int t100_=1;
+    int t99_;
+    int x;
+    if(x>0)
+    {
+    for(t99_=0;t99_<10;t99_=t99_+1)
+    {
+        t100_ = t100_ +1;
+        t99_=t99_*t100_**4**5*6;
+    }
+    }
+}

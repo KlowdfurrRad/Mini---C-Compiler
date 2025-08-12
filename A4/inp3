@@ -1,0 +1,19 @@
+1: x = y + 1
+2: t1 = 10
+3: if x > t1 goto L1
+4: z = x + 2
+5: t2 = 20
+6: if z < t2 goto L2
+7: z = y + 3
+8: goto L3
+9: L1:
+10: z = x - 1
+11: goto L3
+12: L2:
+13: w = z + 1
+14: L3:
+15: print w
+
+2
+4
+13

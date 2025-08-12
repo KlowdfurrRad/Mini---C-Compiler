@@ -1,0 +1,31 @@
+int x1;
+char a_11[20];
+int a;
+int b;
+int  main()
+{
+    int out1;
+    int out2;
+    int z;
+    if (!(a > b)) 
+    {
+        if(2>=5)
+        {
+            if(a==b)
+        {
+            if(4!=7)
+            {
+            z=5;
+            }
+        else
+        {
+            out2=a*b+5**6;
+        }
+        }
+        else 
+        {
+        out1 = 0;
+        }
+        }
+    }
+}

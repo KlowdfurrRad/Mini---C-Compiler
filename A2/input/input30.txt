@@ -1,0 +1,19 @@
+int x;
+int y;
+int z;
+
+int main(int a,int b,int c)
+{
+   if(a<b)
+   {
+      y=y+1;
+   }
+   else if(b>c)
+   {
+      z=z+1;
+   }
+   else
+   {
+      x=x+1;
+   }
+}

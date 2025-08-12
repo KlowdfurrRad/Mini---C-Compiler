@@ -1,0 +1,7 @@
+int main(){
+	for(;i<20;_printf("Hello World\n",ran_2d)){
+		return func();	
+	}
+}
+
+int y[200];

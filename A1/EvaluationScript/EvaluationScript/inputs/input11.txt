@@ -1,0 +1,7 @@
+int main(){
+	for(char i[100];j<20;k){
+		if(i < j){
+			;
+		}else ;
+	}
+}

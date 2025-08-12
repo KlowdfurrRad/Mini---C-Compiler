@@ -1,0 +1,31 @@
+global result
+global flag
+t1 = 0
+flag = t1
+add:
+x = param1
+y = param2
+t2 = x
+t3 = y
+t4 = t2 + t3
+result = t4
+t5 = x
+t6 = y
+t7 = t5 + t6
+retval = t7
+return
+main:
+t8 = 5
+a = t8
+t9 = 10
+b = t9
+t10 = a
+t11 = b
+param1 = t10
+param2 = t11
+call add
+t12 = retval
+c = t12
+t13 = 0
+retval = t13
+return

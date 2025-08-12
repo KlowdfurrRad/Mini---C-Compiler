@@ -1,0 +1,65 @@
+More doubts:
+1a) Do we need to support variable length character array definition.
+int x;
+char arr[x]; 
+--NOT ALLOWED , HYTHAYSH
+
+1aa) comparison of str[0] and 'a' 
+--No need to support , shanmukh
+
+1b) Is char arr[10*5]; allowed ? 
+
+1c) Are there expressions in global scope. int x = 10 * 50;
+-- clarified sumanth and isfarul. No int x = 10; also ! 
+
+1d) It is mentionned no semantic errors. It is also mentionned we have to check if a variable is defined previously if it being used.
+Do we have to check if there is redeclaration of variables too? Or is this guaranteed not be there as there will be no semantic errors in the test cases. 
+Do we have to check any types? No ig
+
+1e) How do we have to declare global arrays ?
+--What the hell man. He didnt even answer it. Bruh.
+
+1f) Do we have to put return 0 at the end of function if not already there
+
+2) As it is mentionned that character arrays can be passed as arguments had some doubts.
+Which of the following are required to be supported in function defintions:
+--Passing of character arrays not required, asked by me
+
+a) int func(char arr[]){}
+b) int func(char arr[10]){}
+c) int func(char arr[10*5+7]){}
+
+3) All if - else blocks seem to be fully bracketed with {}. Will this always be the case in evaluation testcases as well?
+--said yes
+3b) Will while loops, for loops also be fully bracketed with {}?
+--said yes
+
+4) Will there be if - else if - else blocks ? (None are in sample testcases)
+-- says its supported
+
+5) "The conditions will be only with integer expressions. No strings or characters will
+be used in conditions." -- This implies that all COMPARATORS (==,>=,<= etc.) can only compare integer expressions.
+As a == b is treated an integer.
+Does this imply that conditions of the form "(a == b) == (b == c)" are valid conditions?
+
+6) bool -> int type conversion allowed because of the below .This implies the above example works.
+--Maybe allowed. But he said in assignments no compound conditionals.
+
+7) Is int -> bool type conversion allowed ?
+-- AFAIK No
+
+8) testcase 13 has a peculiar example of 'return a == b'.
+Does this imply that there may be private testcases such as :
+
+if ( ((a == b) * c) > (a < b) ) {
+
+} else {
+
+}
+If so it basically implies booleans are to be treated exactly the same as integers.
+This raises several questions about int -> bool , bool -> int type conversions.
+The bool -> int type conversion is implicit. (As bools are represented as 0 or 1)
+However int -> bool has to be implemented by us as t1 = a != 0
+Is 'if (a)' valid.
+Is ''
+Do we need to support 

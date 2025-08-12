@@ -1,0 +1,13 @@
+int main()
+{
+    int a;
+    int b;
+    int x;
+    int y;
+    int d;
+    if(a==b||x==f(f(a+b)+f(a**d)))
+    {
+        y=y+1;
+    }
+    g(a+b);
+}

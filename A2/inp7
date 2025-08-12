@@ -1,0 +1,7 @@
+int main(){
+	int res;
+	int x;
+	int y;
+	//this is a commment
+	res = x+y*(x-y);
+}
